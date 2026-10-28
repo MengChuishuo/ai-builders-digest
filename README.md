@@ -1,6 +1,6 @@
 # AI Builders Digest · GitHub Actions
 
-每天北京时间 08:00，由 GitHub 托管的 Linux runner 拉取 Follow Builders 中央 feed，调用 OpenAI API 生成英文报告，并通过 Resend 发邮件。电脑可以关机；GitHub 定时任务可能排队延迟，不能保证 08:00 准点到达。
+每天北京时间 08:00，由 GitHub 托管的 Linux runner 拉取 Follow Builders 中央 feed，通过 OpenAI Responses 兼容接口生成英文报告，并通过 Resend 发邮件。当前部署使用 Right Code 的 `gpt-6-sol`，API 地址为 `https://rightapi.ai/v1`。电脑可以关机；GitHub 定时任务可能排队延迟，不能保证 08:00 准点到达。
 
 ## 部署配置
 
@@ -10,13 +10,14 @@
 
 | 类型 | 名称 | 内容 |
 |---|---|---|
-| Secret | `OPENAI_API_KEY` | OpenAI API 密钥，需有 API 余额与模型访问权限 |
+| Secret | `OPENAI_API_KEY` | 对应模型服务的 API 密钥，需有余额与模型访问权限 |
 | Secret | `RESEND_API_KEY` | 已用于本地日报的 Resend 密钥 |
 | Secret | `DIGEST_TO` | 收件邮箱 |
 | Variable（可选） | `OPENAI_MODEL` | 默认 `gpt-4.1-mini`，需支持 Responses API 结构化输出 |
+| Variable（可选） | `OPENAI_BASE_URL` | 默认 `https://api.openai.com/v1`；Right Code 配置为 `https://rightapi.ai/v1`，须支持 Responses API 和结构化输出 |
 | Variable（可选） | `DIGEST_FROM` | 默认 `AI Builders Digest <digest@resend.dev>`，可改为 Resend 已验证域名的发件地址 |
 
-Resend 测试域名的收件限制仍然适用。OpenAI API 费用独立于 ChatGPT/Codex 订阅。
+Resend 测试域名的收件限制仍然适用。模型请求向配置的服务商发送 feed 文本，按该服务商的 API 规则计费，与 ChatGPT/Codex 订阅独立。
 
 1. 在 Actions → Daily AI Builders Digest → Run workflow 运行一次。
 2. 确认任务成功、Resend 接受邮件，并检查邮箱。
@@ -59,4 +60,5 @@ python3 digest.py --preview
 - [Follow Builders](https://github.com/zarazhangrui/follow-builders)
 - [GitHub Actions schedule](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
 - [OpenAI Responses API](https://platform.openai.com/docs/api-reference/responses)
+- [Right Code 接入文档](https://docs.rightapi.ai/)
 - [Resend 幂等发送](https://resend.com/docs/dashboard/emails/idempotency-keys)

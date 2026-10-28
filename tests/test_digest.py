@@ -1,7 +1,23 @@
 import unittest
-from digest import prepare, validate_report, deliver_pending
+import json
+from unittest.mock import patch
+from digest import prepare, validate_report, deliver_pending, summarize
 
 class DigestTests(unittest.TestCase):
+    def test_compatible_provider_returns_validated_source_decisions(self):
+        decisions=[{'id':'s1','include':True,'summary':'A launched a product.','reason':''}]
+        response={'status':'completed','output':[{'content':[{'type':'output_text','text':json.dumps({'decisions':decisions})}]}]}
+        with patch.dict('os.environ', {'OPENAI_BASE_URL':'https://rightapi.ai/v1/', 'OPENAI_MODEL':'gpt-6-sol', 'OPENAI_API_KEY':'test-key'}), patch('digest.request',return_value=response) as call:
+            self.assertEqual(summarize([{'id':'s1','content':'A launched a product.'}]), decisions)
+            self.assertEqual(call.call_args.args[0], 'https://rightapi.ai/v1/responses')
+            self.assertEqual(call.call_args.args[1]['model'], 'gpt-6-sol')
+
+    def test_invalid_provider_address_stops_before_sending_credentials(self):
+        with patch.dict('os.environ', {'OPENAI_BASE_URL':'http://provider.example/v1', 'OPENAI_API_KEY':'test-key'}), patch('digest.request') as call:
+            with self.assertRaisesRegex(RuntimeError, 'OPENAI_BASE_URL'):
+                summarize([{'id':'s1','content':'source'}])
+            call.assert_not_called()
+
     def test_filter_seen_and_require_episode_link(self):
         feeds={'x':{'generatedAt':'2026-10-28T00:00:00Z','x':[{'name':'A','bio':'Builder','tweets':[{'url':'https://x.com/a/status/1','text':'old'},{'url':'https://x.com/a/status/2','text':'new'}]}]},'podcasts':{'podcasts':[{'url':'https://youtube.com/@pod','title':'Missing link','transcript':'text'}]},'blogs':{'blogs':[]}}
         items,notes=prepare(feeds, {'https://x.com/a/status/1'})
