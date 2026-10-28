@@ -1,0 +1,20 @@
+name: Checks
+on:
+  pull_request:
+  push:
+    paths-ignore:
+      - '.state/**'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m py_compile digest.py
+      - run: python -m unittest discover -s tests -v

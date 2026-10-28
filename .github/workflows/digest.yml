@@ -1,0 +1,34 @@
+name: Daily AI Builders Digest
+on:
+  schedule:
+    - cron: '0 0 * * *' # 08:00 Asia/Shanghai; GitHub may start late.
+  workflow_dispatch:
+permissions:
+  contents: write # Persist delivery checkpoint; never put API keys in this file.
+concurrency:
+  group: ai-builders-digest
+  cancel-in-progress: false
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check syntax
+        run: python -m py_compile digest.py
+      - name: Verify delivery safeguards
+        run: python -m unittest discover -s tests -v
+      - name: Generate and email report
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          DIGEST_TO: ${{ secrets.DIGEST_TO }}
+          DIGEST_FROM: ${{ vars.DIGEST_FROM }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+        run: python digest.py
