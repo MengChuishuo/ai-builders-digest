@@ -2,6 +2,7 @@ name: Daily AI Builders Digest
 on:
   schedule:
     - cron: '0 0 * * *' # 08:00 Asia/Shanghai; GitHub may start late.
+    - cron: '17,37 0,1 * * *' # Backups at 08:17, 08:37, 09:17, 09:37; daily checkpoint prevents repeat email.
   workflow_dispatch:
 permissions:
   contents: write # Persist delivery checkpoint; never put API keys in this file.

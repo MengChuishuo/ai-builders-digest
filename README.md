@@ -2,6 +2,8 @@
 
 每天北京时间 08:00，由 GitHub 托管的 Linux runner 拉取 Follow Builders 中央 feed，通过 OpenAI Responses 兼容接口生成英文报告，并通过 Resend 发邮件。当前部署使用 Right Code 的 `gpt-6-sol`，API 地址为 `https://rightapi.ai/v1`。电脑可以关机；GitHub 定时任务可能排队延迟，不能保证 08:00 准点到达。
 
+除 08:00 主计划外，增加北京时间 08:17、08:37、09:17、09:37 四次后备触发。当天已成功发送时，后备运行会在获取 feed 和调用模型前退出，不会重复发邮件。后备触发可减少单次漏触发或运行失败造成的漏发，但仍依赖 GitHub 的同一调度服务，无法保证准点或绝不漏触发。
+
 ## 部署配置
 
 使用独立的 **private** 仓库，默认分支为 `main`。上传本目录所有文件（包括 `.github` 和 `.state`）。
