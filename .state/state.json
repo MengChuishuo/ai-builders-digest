@@ -170,31 +170,22 @@
     "https://x.com/steipete/status/2116153238563242385",
     "https://x.com/steipete/status/2116121832919122164",
     "https://x.com/adityaag/status/2116249251651215822",
-    "https://x.com/claudeai/status/2116220869479428500"
+    "https://x.com/claudeai/status/2116220869479428500",
+    "https://x.com/swyx/status/2116773135668404286",
+    "https://x.com/swyx/status/2116642586387730593",
+    "https://x.com/swyx/status/2116544052267205093",
+    "https://x.com/thsottiaux/status/2116692529970311254",
+    "https://x.com/petergyang/status/2116754343315841471",
+    "https://x.com/petergyang/status/2116733034926100841",
+    "https://x.com/petergyang/status/2116732887265656978",
+    "https://x.com/rauchg/status/2116710688550994042",
+    "https://x.com/levie/status/2116652002830963114",
+    "https://x.com/garrytan/status/2116640529232609515",
+    "https://x.com/mattturck/status/2116653171741470990",
+    "https://x.com/nikunj/status/2116624458198982668",
+    "https://x.com/nikunj/status/2116554844207198501"
   ],
-  "pending": {
-    "date": "2026-11-02",
-    "created": 1793589651.8086202,
-    "body": "AI Builders Digest \u2014 2026-11-02\n\nLatest central-feed updates (not independently verified):\nx: feed timestamp 2026-11-01T06:26:17.261Z\npodcasts: feed timestamp 2026-11-01T06:26:21.598Z\nblogs: feed timestamp 2026-11-01T06:26:21.897Z\n\nX / TWITTER\n\nSwyx\nSwyx says Karpathy used medium effort with Opus 5.5 on Hackertube, which Swyx says launched today. Swyx argues that model effort settings are largely a matter of taste rather than a rule to optimize universally.\nhttps://x.com/swyx/status/2116773135668404286\n\nSwyx\nSwyx argues that, when throughput is the constraint, low-effort model runs paired with a critique loop can outperform a single maximum-effort run.\nhttps://x.com/swyx/status/2116642586387730593\n\nAaron Levie\nBox CEO Aaron Levie proposes a test for ambitious AI use: if a team could have produced the same result before AI, it is probably not pushing far enough. He argues that AI should enable qualitatively better prototypes, engineering, research and business processes\u2014not merely faster versions of existing work\u2014while acknowledging that its intelligence remains uneven.\nhttps://x.com/levie/status/2116652002830963114\n\nCOVERAGE\nFeed returned 13 X posts from 8 accounts, 0 blog articles and 1 podcast episodes.\n13 previously unprocessed items had usable text and links; 3 included.\nPodcast Using Agents for Long-Horizon Financial Work \u2014 Aman Singh, Arca: omitted because the feed lacks a direct episode link.\nOmitted Swyx: Only points to a clip; its subject is not supplied. https://x.com/swyx/status/2116544052267205093\nOmitted Thibault Sottiaux: \u201cBanked 1/2\u201d has no supplied context. https://x.com/thsottiaux/status/2116692529970311254\nOmitted Peter Yang: The linked audio is not described, so the preference lacks context. https://x.com/petergyang/status/2116754343315841471\nOmitted Peter Yang: Personal Halloween preference unrelated to AI building. https://x.com/petergyang/status/2116733034926100841\nOmitted Peter Yang: Personal holiday preference unrelated to AI building. https://x.com/petergyang/status/2116732887265656978\nOmitted Guillermo Rauch: The subject of \u201cthis\u201d is available only through an unsupplied link. https://x.com/rauchg/status/2116710688550994042\nOmitted Garry Tan: Political commentary with no substantive AI-builder connection. https://x.com/garrytan/status/2116640529232609515\nOmitted Matt Turck: The referenced \u201cclassic\u201d is not identified in the supplied text. https://x.com/mattturck/status/2116653171741470990\nOmitted Nikunj Kothari: Personal observation about the weather. https://x.com/nikunj/status/2116624458198982668\nOmitted Nikunj Kothari: Halloween costume joke offers no substantive AI-builder information. https://x.com/nikunj/status/2116554844207198501\n\nGenerated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders",
-    "ids": [
-      "https://x.com/swyx/status/2116773135668404286",
-      "https://x.com/swyx/status/2116642586387730593",
-      "https://x.com/swyx/status/2116544052267205093",
-      "https://x.com/thsottiaux/status/2116692529970311254",
-      "https://x.com/petergyang/status/2116754343315841471",
-      "https://x.com/petergyang/status/2116733034926100841",
-      "https://x.com/petergyang/status/2116732887265656978",
-      "https://x.com/rauchg/status/2116710688550994042",
-      "https://x.com/levie/status/2116652002830963114",
-      "https://x.com/garrytan/status/2116640529232609515",
-      "https://x.com/mattturck/status/2116653171741470990",
-      "https://x.com/nikunj/status/2116624458198982668",
-      "https://x.com/nikunj/status/2116554844207198501"
-    ],
-    "to": "chuishuomeng@gmail.com",
-    "from": "AI Builders Digest <digest@resend.dev>",
-    "key": "builders-c63c9c4b51cd541685e7846f3905611c15aa4bfa2d50bf3bb59024b72b7a425b"
-  },
-  "last_date": "2026-11-01",
-  "last_email_id": "01a19516-f545-73a5-82df-649696a770ba"
+  "pending": null,
+  "last_date": "2026-11-02",
+  "last_email_id": "01a19a46-2d6a-7bda-8924-2ff503101f28"
 }
