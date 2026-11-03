@@ -185,7 +185,38 @@
     "https://x.com/nikunj/status/2116624458198982668",
     "https://x.com/nikunj/status/2116554844207198501"
   ],
-  "pending": null,
+  "pending": {
+    "date": "2026-11-03",
+    "created": 1793678277.771309,
+    "body": "AI Builders Digest \u2014 2026-11-03\n\nLatest central-feed updates (not independently verified):\nx: feed timestamp 2026-11-02T06:35:38.590Z\npodcasts: feed timestamp 2026-11-02T06:36:33.429Z\nblogs: feed timestamp 2026-11-02T06:36:33.994Z\n\nX / TWITTER\n\nAndrej Karpathy\nAndrej Karpathy says he used Claude to filter 43 million Hacker News comments into 6,454 repeatedly recommended videos, then built and deployed HackerTube in about two hours with limited manual setup. The project keeps state in the browser, uses representative video frames as thumbnails, and makes its underlying comment-analysis data available for others to explore.\nhttps://x.com/karpathy/status/2116957135661945283\n\nPeter Yang\nPeter Yang previews interviews on AI-assisted caregiving, avoiding generic AI-generated design, and working with coding agents. He says Matt Pocock\u2019s AI skills have more than 300,000 GitHub stars, and attributes to a friend the claim that Jacob Sansbury runs a 10-person gaming company spending $32 million a year on Claude.\nhttps://x.com/petergyang/status/2117059131349868790\n\nPeter Yang\nIn a conversation shared by Peter Yang, a Google Labs product director questions which products still need a human-facing UI. She distinguishes experiences people want to create, learn from, or consume themselves from tasks where they may prefer not to interact with the interface at all.\nhttps://x.com/petergyang/status/2116987415319740756\n\nPeter Yang\nPeter Yang says no single AI tool currently wins every category for him: he prefers ChatGPT and Codex for browser and computer use, Claude for design and video editing, and Grok Bot for always-on agents and scheduled jobs. He also finds Gemini promising for writing but says he needs to test it further.\nhttps://x.com/petergyang/status/2116946320674152810\n\nThariq\nThariq says he is adding a fire-fighting taekwondo character and changing his project\u2019s art style from 3D models to generated sprites.\nhttps://x.com/trq212/status/2116976789046350040\n\nAmjad Masad\nReplit CEO Amjad Masad predicts that users of subsidized AI subscriptions may face an abrupt change in terms. He provides no supporting details in the post.\nhttps://x.com/amasad/status/2117010858845089805\n\nAmjad Masad\nReplit CEO Amjad Masad says a single toggle can enable a site feedback widget that turns users\u2019 feedback into prompts for building agents.\nhttps://x.com/amasad/status/2116998155925360965\n\nGuillermo Rauch\nVercel CEO Guillermo Rauch argues that builders should retain control of their agents\u2019 harnesses, data, connections, and runtimes rather than depend on one model provider. He advocates local models and open source while acknowledging that the largest models may not yet be practical to run locally.\nhttps://x.com/rauchg/status/2117000819623243925\n\nGuillermo Rauch\nVercel CEO Guillermo Rauch says Gemini is performing well in his tests on two high-complexity projects. He does not provide results or describe the projects in the post.\nhttps://x.com/rauchg/status/2116988333096370443\n\nAaron Levie\nBox CEO Aaron Levie argues that information-heavy roles are shifting from doing work with agent assistance to managing teams of agents. He predicts that parallel agent work could weaken the traditional link between hours worked and output, rewarding organizations that reorganize their workflows around it.\nhttps://x.com/levie/status/2117134917847093491\n\nGarry Tan\nY Combinator CEO Garry Tan claims Particle-1 matches much larger models on agentic retrieval at one twenty-third of their price. The post does not provide benchmark details.\nhttps://x.com/garrytan/status/2117137390016073977\n\nZara Zhang\nZara Zhang offers a playful interface idea: make a Linktree-style collection of links into an actual tree.\nhttps://x.com/zarazhangrui/status/2117086544586780867\n\nCOVERAGE\nFeed returned 22 X posts from 11 accounts, 0 blog articles and 1 podcast episodes.\n22 previously unprocessed items had usable text and links; 12 included.\nPodcast Ep 95: Modal CEO on the Future of Inference, the Chaos of the GPU Market &amp; Origins of the Sandbox Bet: omitted because the feed lacks a direct episode link.\nOmitted Swyx: Contains only a link and no substantive context. https://x.com/swyx/status/2116782055665402157\nOmitted Thibault Sottiaux: Unexplained progress notation with no product or technical detail. https://x.com/thsottiaux/status/2117035794678546764\nOmitted Thibault Sottiaux: Personal joke with no identifiable AI or technical insight. https://x.com/thsottiaux/status/2116936205623611781\nOmitted Thibault Sottiaux: Personal joke with no identifiable AI or technical insight. https://x.com/thsottiaux/status/2116936031866077423\nOmitted Thariq: Progress update and video teaser without enough context to convey a substantive development. https://x.com/trq212/status/2116977363728867664\nOmitted Guillermo Rauch: Promotional comparison to Formula 1 without a substantive AI or product announcement. https://x.com/rauchg/status/2117039740096847920\nOmitted Garry Tan: Broad robotics prediction whose supporting context is only in an unavailable link. https://x.com/garrytan/status/2116941191526895975\nOmitted Garry Tan: Vague promotional claim without a concrete hard-tech announcement or analysis. https://x.com/garrytan/status/2116909591607099793\nOmitted Dan Shipper: Reaction to unspecified linked context with no independent detail. https://x.com/danshipper/status/2117014507083948453\nOmitted Dan Shipper: Judgment about unspecified linked context with no independent detail. https://x.com/danshipper/status/2116978123044688304\n\nGenerated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders",
+    "ids": [
+      "https://x.com/karpathy/status/2116957135661945283",
+      "https://x.com/swyx/status/2116782055665402157",
+      "https://x.com/thsottiaux/status/2117035794678546764",
+      "https://x.com/thsottiaux/status/2116936205623611781",
+      "https://x.com/thsottiaux/status/2116936031866077423",
+      "https://x.com/petergyang/status/2117059131349868790",
+      "https://x.com/petergyang/status/2116987415319740756",
+      "https://x.com/petergyang/status/2116946320674152810",
+      "https://x.com/trq212/status/2116977363728867664",
+      "https://x.com/trq212/status/2116976789046350040",
+      "https://x.com/amasad/status/2117010858845089805",
+      "https://x.com/amasad/status/2116998155925360965",
+      "https://x.com/rauchg/status/2117039740096847920",
+      "https://x.com/rauchg/status/2117000819623243925",
+      "https://x.com/rauchg/status/2116988333096370443",
+      "https://x.com/levie/status/2117134917847093491",
+      "https://x.com/garrytan/status/2117137390016073977",
+      "https://x.com/garrytan/status/2116941191526895975",
+      "https://x.com/garrytan/status/2116909591607099793",
+      "https://x.com/zarazhangrui/status/2117086544586780867",
+      "https://x.com/danshipper/status/2117014507083948453",
+      "https://x.com/danshipper/status/2116978123044688304"
+    ],
+    "to": "chuishuomeng@gmail.com",
+    "from": "AI Builders Digest <digest@resend.dev>",
+    "key": "builders-75b21b1215e3bf395554dac8ae49f7efb8672eb99e2a438b52e119faa015f840"
+  },
   "last_date": "2026-11-02",
   "last_email_id": "01a19a46-2d6a-7bda-8924-2ff503101f28"
 }
