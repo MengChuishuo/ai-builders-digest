@@ -546,7 +546,42 @@
     "https://x.com/adityaag/status/2121372222292201767",
     "https://x.com/adityaag/status/2121281677238604148"
   ],
-  "pending": null,
+  "pending": {
+    "date": "2026-11-16",
+    "created": 1794800858.294664,
+    "body": "AI Builders Digest \u2014 2026-11-16\n\nLatest central-feed updates (not independently verified):\nx: feed timestamp 2026-11-15T06:26:52.164Z\npodcasts: feed timestamp 2026-11-15T06:26:56.378Z\nblogs: feed timestamp 2026-11-15T06:26:56.846Z\n\nX / TWITTER\n\nSwyx\nSwyx argues that AI user experiences remain far below their potential, especially when some models are cheap enough to use freely.\nhttps://x.com/swyx/status/2121757606801023085\n\nJosh Woodward\nJosh Woodward says the Google Wallet connection for Gemini is initially available to all Gemini app users in the United States.\nhttps://x.com/joshwoodward/status/2121755283785699376\n\nJosh Woodward\nJosh Woodward announces a Google Wallet connection in Gemini for personal-finance insights. He suggests using it to chart spending, spot subscription price increases, and build a holiday budget from last year\u2019s spending.\nhttps://x.com/joshwoodward/status/2121755282326102417\n\nPeter Yang\nPeter Yang recommends two Fable 5.2 prompts: `/doctor prompt-audit` to review a Claude Code setup and propose fixes, and `/claude-api prompt-audit [skill name]` to inspect one skill. He wishes Claude Code would suggest these audits when Anthropic releases a new model.\nhttps://x.com/petergyang/status/2121649295950762363\n\nAmjad Masad\nAmjad Masad argues that technology has long improved recursively and grown more autonomous; in his view, AI accelerates that cycle rather than starting it. He points to Douglas Engelbart as someone who understood the pattern.\nhttps://x.com/amasad/status/2121549054173757554\n\nAmjad Masad\nAmjad Masad argues that as billions of interdependent activities accelerate, failures once considered rare become everyday events. He frames this as a growing challenge for complex systems.\nhttps://x.com/amasad/status/2121519931741127144\n\nGuillermo Rauch\nGuillermo Rauch says two prompts using fx and Gemini Argon produced a UI built with Web Components and no framework. He reports that the agent reused 14 UI SDK behaviors, including window resizing, typeahead, keyboard focus, ARIA, and WebMCP agent control.\nhttps://x.com/rauchg/status/2121804295381377342\n\nGuillermo Rauch\nGuillermo Rauch describes his project workflow as planning with the smartest model, then delegating implementation to fast-model subagents through a one-line instruction. He says the subagents work well and fit in 6.33 MB.\nhttps://x.com/rauchg/status/2121739228698886454\n\nAaron Levie\nAaron Levie predicts that improvements in coding, tool use, and computer use will make software-using agents advance faster than agents in other knowledge-work domains. He argues that more work will become \u201ccoding-shaped\u201d: agents can generate software or operate existing tools, while domain expertise supplies judgment within workflows.\nhttps://x.com/levie/status/2121686564078297461\n\nGarry Tan\nGarry Tan calls for modernizing the FAA, arguing that paper charts, copper wire, and brittle legacy systems lack adequate failsafes and modern software.\nhttps://x.com/garrytan/status/2121727702025765094\n\nMatt Turck\nMatt Turck argues that NVIDIA has both the financial capacity and a clear business interest in open-weight AI, and has been willing to make large, founder-like bets. He raises the question of what comes next.\nhttps://x.com/mattturck/status/2121608999053492408\n\nDan Shipper\nDan Shipper says Every publishes its frontier team\u2019s AI experiments in a feed intended for agents, with raw code and short write-ups. He recommends it as a source of ideas for builders.\nhttps://x.com/danshipper/status/2121620539655819305\n\nCOVERAGE\nFeed returned 26 X posts from 13 accounts, 0 blog articles and 1 podcast episodes.\n26 previously unprocessed items had usable text and links; 12 included.\nPodcast Ep 97: Jev Creator on Decision Models, Benchmark Fatigue &amp; Why the Labs Missed It: omitted because the feed lacks a direct episode link.\nOmitted Swyx: Potato joke depends on linked context and offers no informative insight. https://x.com/swyx/status/2121815348370612414\nOmitted Swyx: Audience-participation teaser lacks event context or a substantive announcement. https://x.com/swyx/status/2121738675705029005\nOmitted Thibault Sottiaux: Primarily a request for feedback; it lists Daybreak topics without explaining a release or technical change. https://x.com/thsottiaux/status/2121845965997101118\nOmitted Peter Yang: Request for repo stars supplies no substantive information about the repo. https://x.com/petergyang/status/2121637240132735289\nOmitted Amjad Masad: Vague promotional claim about autonomous businesses provides no supporting detail. https://x.com/amasad/status/2121765647168483589\nOmitted Guillermo Rauch: Celebratory remark and decorative text lack an identifiable announcement or insight. https://x.com/rauchg/status/2121825273373229134\nOmitted Garry Tan: Endorsement of Aside Browser gives no concrete capability or supporting explanation. https://x.com/garrytan/status/2121824006819258485\nOmitted Garry Tan: Promotional reply depends on missing quoted context. https://x.com/garrytan/status/2121768476775989404\nOmitted Zara Zhang: Agreement refers to missing quoted context. https://x.com/zarazhangrui/status/2121654053453357342\nOmitted Nikunj Kothari: Anticipation of incident reports lacks the context needed to identify the incidents. https://x.com/nikunj/status/2121832102182453518\nOmitted Nikunj Kothari: A bookshelf label without the linked list contains no usable recommendations or analysis. https://x.com/nikunj/status/2121640157443215824\nOmitted Peter Steinberger: Popcorn emoji depends entirely on missing linked context. https://x.com/steipete/status/2121706904917520875\nOmitted Dan Shipper: Claim about an email-writing example depends on an unavailable linked demonstration. https://x.com/danshipper/status/2121652571211510094\nOmitted Dan Shipper: Link to an experiment write-up supplies no details about the experiment. https://x.com/danshipper/status/2121626458745639162\n\nGenerated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders",
+    "ids": [
+      "https://x.com/swyx/status/2121815348370612414",
+      "https://x.com/swyx/status/2121757606801023085",
+      "https://x.com/swyx/status/2121738675705029005",
+      "https://x.com/joshwoodward/status/2121755283785699376",
+      "https://x.com/joshwoodward/status/2121755282326102417",
+      "https://x.com/thsottiaux/status/2121845965997101118",
+      "https://x.com/petergyang/status/2121649295950762363",
+      "https://x.com/petergyang/status/2121637240132735289",
+      "https://x.com/amasad/status/2121765647168483589",
+      "https://x.com/amasad/status/2121549054173757554",
+      "https://x.com/amasad/status/2121519931741127144",
+      "https://x.com/rauchg/status/2121825273373229134",
+      "https://x.com/rauchg/status/2121804295381377342",
+      "https://x.com/rauchg/status/2121739228698886454",
+      "https://x.com/levie/status/2121686564078297461",
+      "https://x.com/garrytan/status/2121824006819258485",
+      "https://x.com/garrytan/status/2121768476775989404",
+      "https://x.com/garrytan/status/2121727702025765094",
+      "https://x.com/mattturck/status/2121608999053492408",
+      "https://x.com/zarazhangrui/status/2121654053453357342",
+      "https://x.com/nikunj/status/2121832102182453518",
+      "https://x.com/nikunj/status/2121640157443215824",
+      "https://x.com/steipete/status/2121706904917520875",
+      "https://x.com/danshipper/status/2121652571211510094",
+      "https://x.com/danshipper/status/2121626458745639162",
+      "https://x.com/danshipper/status/2121620539655819305"
+    ],
+    "to": "chuishuomeng@gmail.com",
+    "from": "AI Builders Digest <digest@resend.dev>",
+    "key": "builders-0e8ab3c2bbc2990b2eab2fffbe4052b6d97c06cdcb00c83265abe242dc09c221"
+  },
   "last_date": "2026-11-15",
   "last_email_id": "01a1dd50-032d-733e-a620-e18dcbc1d1fe"
 }
