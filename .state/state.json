@@ -572,7 +572,35 @@
     "https://x.com/danshipper/status/2121626458745639162",
     "https://x.com/danshipper/status/2121620539655819305"
   ],
-  "pending": null,
+  "pending": {
+    "date": "2026-11-17",
+    "created": 1794894082.3023212,
+    "body": "AI Builders Digest \u2014 2026-11-17\n\nLatest central-feed updates (not independently verified):\nx: feed timestamp 2026-11-16T06:42:15.797Z\npodcasts: feed timestamp 2026-11-16T06:42:18.883Z\nblogs: feed timestamp 2026-11-16T06:42:19.234Z\n\nX / TWITTER\n\nThibault Sottiaux\nThibault Sottiaux of OpenAI\u2019s Codex and ChatGPT teams says the Codex team might have fixed the \u201cmodel at capacity\u201d errors users have encountered. He frames the fix as tentative, not confirmed.\nhttps://x.com/thsottiaux/status/2122206990101536852\n\nPeter Yang\nAnthropic\u2019s Nate Parrott says Claude can repeatedly produce similar app designs because each request arrives in a fresh context. He says the Claude Design prompt counters this by naming fonts and colors the model overuses and telling it to avoid them unless the user asks.\nhttps://x.com/petergyang/status/2122132596352327816\n\nPeter Yang\nAnthropic\u2019s Nate Parrott says prototyping ideas that took weeks while building Arc can now take one to two days at Anthropic. The slower part, he says, is still putting a product in people\u2019s hands and learning whether they use it.\nhttps://x.com/petergyang/status/2122060856498524510\n\nGuillermo Rauch\nVercel CEO Guillermo Rauch introduced xeet, a hermetic Rust/Wasm renderer that previews X posts as PNGs without a browser, network, filesystem or system fonts. He reports roughly 1 ms renders and says it is 100\u20131,000 times faster than browser screenshots while reproducing details such as text shaping, line breaks, font fallbacks and \u201cShow more\u201d rules. Rauch describes it as an \u201cautorepo\u201d: a Chrome-based oracle checks text-layout rules, while a CI canary tracks changes and files signed PRs for agents.\nhttps://x.com/rauchg/status/2122184794209714368\n\nGuillermo Rauch\nGuillermo Rauch jokes that an AI model named his system-slowdown diagnostic CLI \u201chog,\u201d suggesting that, alongside cache invalidation, computer science\u2019s other notoriously hard problem may be solved.\nhttps://x.com/rauchg/status/2122127120055034258\n\nZara Zhang\nBuilder Zara Zhang suggests that being good at LinkedIn may make someone bad at X\u2014a concise opinion on how platform-specific communication styles can conflict.\nhttps://x.com/zarazhangrui/status/2122021380745290202\n\nDan Shipper\nEvery CEO Dan Shipper says his team is working on \u201ccompounding skills\u201d that improve with use. He says he made a skill for writing context-window summaries and iterated on it with autoresearch until its outputs reached 80% of his subjective preference compared with a no-skill baseline.\nhttps://x.com/danshipper/status/2122091033001337134\n\nCOVERAGE\nFeed returned 19 X posts from 11 accounts, 0 blog articles and 1 podcast episodes.\n19 previously unprocessed items had usable text and links; 7 included.\nPodcast Tokenization, Agentic Trading, Harmonic: Robinhood's Mission to Expand Ownership with CEO Vlad Tenev: omitted because the feed lacks a direct episode link.\nOmitted Swyx: The claim depends on linked context that is not supplied. https://x.com/swyx/status/2122066060769952161\nOmitted Swyx: Mentions a write-up but gives no substance from it. https://x.com/swyx/status/2122032217430032548\nOmitted Swyx: Mentions a recap but gives no substance from it. https://x.com/swyx/status/2122031563961684032\nOmitted Peter Yang: The disputed allegation is not an AI-builder insight, and the cited reporting is not supplied. https://x.com/petergyang/status/2122039657001300125\nOmitted Nan Yu: Asks for home-automation recommendations without providing a finding or analysis. https://x.com/thenanyu/status/2122096965865664924\nOmitted Nan Yu: Personal observation without an AI-builder takeaway. https://x.com/thenanyu/status/2122096121946468451\nOmitted Thariq: The arena and characters lack enough context to identify the product or update. https://x.com/trq212/status/2122154124024381828\nOmitted Amjad Masad: Vague personal remark with no substantive detail. https://x.com/amasad/status/2122185760799609017\nOmitted Amjad Masad: Reaction to an unavailable summary. https://x.com/amasad/status/2122062419010961439\nOmitted Zara Zhang: Personal reaction to a store with no supplied builder-relevant context. https://x.com/zarazhangrui/status/2122021053442703852\nOmitted Nikunj Kothari: Event registration promotion; it supplies topics but no findings from the session. https://x.com/nikunj/status/2122042319419609105\nOmitted Aditya Agarwal: Inspirational aerospace post without a substantive AI-builder announcement or insight. https://x.com/adityaag/status/2122003237335343457\n\nGenerated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders",
+    "ids": [
+      "https://x.com/swyx/status/2122066060769952161",
+      "https://x.com/swyx/status/2122032217430032548",
+      "https://x.com/swyx/status/2122031563961684032",
+      "https://x.com/thsottiaux/status/2122206990101536852",
+      "https://x.com/petergyang/status/2122132596352327816",
+      "https://x.com/petergyang/status/2122060856498524510",
+      "https://x.com/petergyang/status/2122039657001300125",
+      "https://x.com/thenanyu/status/2122096965865664924",
+      "https://x.com/thenanyu/status/2122096121946468451",
+      "https://x.com/trq212/status/2122154124024381828",
+      "https://x.com/amasad/status/2122185760799609017",
+      "https://x.com/amasad/status/2122062419010961439",
+      "https://x.com/rauchg/status/2122184794209714368",
+      "https://x.com/rauchg/status/2122127120055034258",
+      "https://x.com/zarazhangrui/status/2122021380745290202",
+      "https://x.com/zarazhangrui/status/2122021053442703852",
+      "https://x.com/nikunj/status/2122042319419609105",
+      "https://x.com/danshipper/status/2122091033001337134",
+      "https://x.com/adityaag/status/2122003237335343457"
+    ],
+    "to": "chuishuomeng@gmail.com",
+    "from": "AI Builders Digest <digest@resend.dev>",
+    "key": "builders-cc297d7fed3c41e1520cbd3152cb61d5a6f7e6ca6a75b8f7e2a079e210a6dbca"
+  },
   "last_date": "2026-11-16",
   "last_email_id": "01a1e277-b9af-7279-934c-977a3d379670"
 }
