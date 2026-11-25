@@ -817,15 +817,7 @@
     "https://x.com/claudeai/status/2124929946925793294",
     "https://x.com/claudeai/status/2124929944530587712"
   ],
-  "pending": {
-    "date": "2026-11-25",
-    "created": 1795586503.8283648,
-    "body": "AI Builders Digest \u2014 2026-11-25\n\nLatest central-feed updates (not independently verified):\nx: feed timestamp 2026-11-24T06:30:02.996Z\npodcasts: feed timestamp 2026-11-24T06:30:05.159Z\nblogs: feed timestamp 2026-11-24T06:30:06.477Z\n\nNo new substantive updates were available in this run.\n\nCOVERAGE\nFeed returned 41 X posts from 17 accounts, 0 blog articles and 0 podcast episodes.\n0 previously unprocessed items had usable text and links; 0 included.\n\nGenerated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders",
-    "ids": [],
-    "to": "chuishuomeng@gmail.com",
-    "from": "AI Builders Digest <digest@resend.dev>",
-    "key": "builders-b7366e5bc5bfdbcfea9c1bd734f3a28817f8222cb80ad102fab12f796e8e7446"
-  },
-  "last_date": "2026-11-24",
-  "last_email_id": "01a20c7a-4396-7b87-a929-b8e1fdaad59f"
+  "pending": null,
+  "last_date": "2026-11-25",
+  "last_email_id": "01a2114b-b968-7cdf-b3a0-20a1efb4fa8f"
 }
