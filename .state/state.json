@@ -1099,7 +1099,39 @@
     "https://x.com/adityaag/status/2128900194662277348",
     "https://www.youtube.com/watch?v=KpqDOP3YoTo"
   ],
-  "pending": null,
+  "pending": {
+    "date": "2026-12-07",
+    "created": 1796620185.4741197,
+    "body": "AI Builders Digest \u2014 2026-12-07\n\nLatest central-feed updates (not independently verified):\nx: feed timestamp 2026-12-06T06:28:02.738Z\npodcasts: feed timestamp 2026-12-06T06:28:09.581Z\nblogs: feed timestamp 2026-12-06T06:28:09.899Z\n\nX / TWITTER\n\nJosh Woodward\nJosh Woodward, a Google VP, says an engineer rewrote the Gemini iOS chat view controller from 64,000 lines to 6,000. He reports faster message loading, smoother animations, more precise layouts and improved metrics, and says other app rewrites are underway.\nhttps://x.com/joshwoodward/status/2129386299610267982\n\nAmjad Masad\nReplit CEO Amjad Masad jokes that Nuance Labs\u2019 new avatars may have crossed the uncanny valley\u2014while opening a new frontier for AI psychosis.\nhttps://x.com/amasad/status/2129380162903130561\n\nGuillermo Rauch\nVercel CEO Guillermo Rauch says the linked project has passed 20,000 core tests out of roughly 30,000 release verifications. He argues that stronger verification loops let agents land pull requests faster while improving product quality; the project\u2019s name is not present in the supplied text.\nhttps://x.com/rauchg/status/2129406860239520128\n\nGuillermo Rauch\nVercel CEO Guillermo Rauch says the \ud835\udd4f MCP helps agents ground their work in what is happening. He offers no further implementation details or examples.\nhttps://x.com/rauchg/status/2129347953827668189\n\nPeter Steinberger\nPeter Steinberger says newer models can work directly with SQLite, making his purpose-built CLIs less necessary. He frames it as another example of general model capability overtaking specialized tooling.\nhttps://x.com/steipete/status/2129344796506657146\n\nPeter Steinberger\nPeter Steinberger describes a personal automation: sharing his location with his \u201cdot\u201d through iMessage lets it act as a DJ when he goes to the gym. The linked component is not identified in the supplied text.\nhttps://x.com/steipete/status/2129331569391550546\n\nPODCASTS\n\nAI & I by Every: Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried\nTakeaway: Basecamp CEO Jason Fried sees AI making software exploration dramatically cheaper, but says product judgment, coherence and dependable service still determine what is worth shipping. At 37signals, he says, the shift from AI-assisted research to AI-assisted coding has raised both the pace and ambition of development. He describes support staff submitting fixes, teams evaluating working demos instead of only pitches, and plans to rebuild the Hay email app as six native apps in roughly ten weeks. The company has paused a new Shape Up book while it works out how its product process should change.\n\nFried\u2019s warning is that easy generation invites \u201csuburban sprawl in your product.\u201d He favors small, rapid iterations that let a person assess how each change feels. Agents create another design challenge: their speed and volume can overwhelm Basecamp\u2019s activity view, obscuring human work. He says the team is testing responses without assuming a temporary filter is a permanent solution.\n\nOn the supposed SaaS apocalypse, Fried distinguishes inexpensive, reliable group software from costly subscriptions that give customers a stronger incentive to build alternatives. He argues that shared conventions, maintenance, trust and customer care remain valuable even when individuals can quickly make software for themselves. He expects launching broad new paid products to be harder, while niche markets may offer opportunities. Rather than predict the next model, he says he is watching whether the faster way of working remains enjoyable and sustainable.\nhttps://www.youtube.com/watch?v=8EVMh017XPk\n\nCOVERAGE\nFeed returned 22 X posts from 11 accounts, 0 blog articles and 1 podcast episodes.\n23 previously unprocessed items had usable text and links; 7 included.\nOmitted Peter Yang: Crime-policy commentary is outside the AI builders digest. https://x.com/petergyang/status/2129282978430001171\nOmitted Peter Yang: Fundraising appeal unrelated to AI building. https://x.com/petergyang/status/2129229507030831527\nOmitted Peter Yang: Reaction depends on absent linked context. https://x.com/petergyang/status/2129102952338260449\nOmitted Amanda Askell: Personal chatter without a substantive update. https://x.com/AmandaAskell/status/2129255966562722047\nOmitted Guillermo Rauch: Brief reaction relies on absent linked context. https://x.com/rauchg/status/2129391942257746216\nOmitted Garry Tan: The proposed ASI indicator exists only in an unavailable link. https://x.com/garrytan/status/2129401771231785389\nOmitted Garry Tan: University admissions opinion is outside the AI builders digest. https://x.com/garrytan/status/2129401196611793354\nOmitted Matt Turck: Teaser poses a question but supplies none of the linked AI analysis. https://x.com/mattturck/status/2129334177736904812\nOmitted Matt Turck: Missile commentary is outside the AI builders digest. https://x.com/mattturck/status/2129257899452948713\nOmitted Nikunj Kothari: No substantive claim is available without the linked context. https://x.com/nikunj/status/2129344905403412983\nOmitted Nikunj Kothari: Local park recommendation is unrelated to AI building. https://x.com/nikunj/status/2129290781945213287\nOmitted Peter Steinberger: Fragment lacks enough context to convey a substantive point. https://x.com/steipete/status/2129332031926800569\nOmitted Aditya Agarwal: Airline-food observation is unrelated to AI building. https://x.com/adityaag/status/2129159307354931521\nOmitted Sam Altman: No product or technical detail is available without the link. https://x.com/sama/status/2129317661616337322\nOmitted Sam Altman: The phenomenon is unspecified without the linked context. https://x.com/sama/status/2129287327281508447\nOmitted Sam Altman: Appreciation depends entirely on absent linked context. https://x.com/sama/status/2129286759980941733\n\nGenerated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders",
+    "ids": [
+      "https://x.com/joshwoodward/status/2129386299610267982",
+      "https://x.com/petergyang/status/2129282978430001171",
+      "https://x.com/petergyang/status/2129229507030831527",
+      "https://x.com/petergyang/status/2129102952338260449",
+      "https://x.com/AmandaAskell/status/2129255966562722047",
+      "https://x.com/amasad/status/2129380162903130561",
+      "https://x.com/rauchg/status/2129406860239520128",
+      "https://x.com/rauchg/status/2129391942257746216",
+      "https://x.com/rauchg/status/2129347953827668189",
+      "https://x.com/garrytan/status/2129401771231785389",
+      "https://x.com/garrytan/status/2129401196611793354",
+      "https://x.com/mattturck/status/2129334177736904812",
+      "https://x.com/mattturck/status/2129257899452948713",
+      "https://x.com/nikunj/status/2129344905403412983",
+      "https://x.com/nikunj/status/2129290781945213287",
+      "https://x.com/steipete/status/2129344796506657146",
+      "https://x.com/steipete/status/2129332031926800569",
+      "https://x.com/steipete/status/2129331569391550546",
+      "https://x.com/adityaag/status/2129159307354931521",
+      "https://x.com/sama/status/2129317661616337322",
+      "https://x.com/sama/status/2129287327281508447",
+      "https://x.com/sama/status/2129286759980941733",
+      "https://www.youtube.com/watch?v=8EVMh017XPk"
+    ],
+    "to": "chuishuomeng@gmail.com",
+    "from": "AI Builders Digest <digest@resend.dev>",
+    "key": "builders-0005e3267b8503b978774ec70ec794c7dabe8560bed5f9f3c3e5780bb558f4d3"
+  },
   "last_date": "2026-12-06",
   "last_email_id": "01a249af-6e12-700a-867a-5b9c974696c9"
 }
