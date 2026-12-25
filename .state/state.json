@@ -1625,15 +1625,7 @@
     "https://x.com/sama/status/2135841878721589325",
     "https://x.com/claudeai/status/2135828725987987575"
   ],
-  "pending": {
-    "date": "2026-12-25",
-    "created": 1798170638.6548045,
-    "body": "AI Builders Digest \u2014 2026-12-25\n\nLatest central-feed updates (not independently verified):\nx: feed timestamp 2026-12-24T06:28:00.070Z\npodcasts: feed timestamp 2026-12-24T06:28:07.075Z\nblogs: feed timestamp 2026-12-24T06:28:07.490Z\n\nNo new substantive updates were available in this run.\n\nCOVERAGE\nFeed returned 34 X posts from 17 accounts, 0 blog articles and 1 podcast episodes.\n0 previously unprocessed items had usable text and links; 0 included.\nPodcast How Sahil Lavingia Built an IRS App With Claude: omitted because the feed lacks a direct episode link.\n\nGenerated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders",
-    "ids": [],
-    "to": "chuishuomeng@gmail.com",
-    "from": "AI Builders Digest <digest@resend.dev>",
-    "key": "builders-dcb57df0327713ca53b89bd01be6675b0325169d445ec1116b91626a884d3db0"
-  },
-  "last_date": "2026-12-24",
-  "last_email_id": "01a2a89b-5193-7dd7-88ca-01953982e03b"
+  "pending": null,
+  "last_date": "2026-12-25",
+  "last_email_id": "01a2ab52-7edd-74d5-bbe1-3b500ba0de44"
 }
