@@ -1,36 +1,37 @@
 name: Daily AI Builders Digest
 on:
   schedule:
-    - cron: '0 0 * * *' # 08:00 Asia/Shanghai; GitHub may start late.
-    - cron: '17,37 0,1 * * *' # Backups at 08:17, 08:37, 09:17, 09:37; daily checkpoint prevents repeat email.
+    - cron: '0 0 * * *' # 08:00 Beijing; GitHub may start late.
+    - cron: '17,47 * * * *' # Retry after the computer/model comes online.
   workflow_dispatch:
 permissions:
-  contents: write # Persist delivery checkpoint; never put API keys in this file.
+  contents: write
 concurrency:
   group: ai-builders-digest
   cancel-in-progress: false
 jobs:
   report:
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # This workflow never runs untrusted pull-request code on the personal computer.
+    if: github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, macOS, ARM64, ai-builders-digest]
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Check syntax
-        run: python -m py_compile digest.py
-      - name: Verify delivery safeguards
-        run: python -m unittest discover -s tests -v
-      - name: Generate and email report
+      - name: Check syntax and delivery safeguards
+        run: |
+          /usr/local/bin/python3 -m py_compile digest.py scripts/run_local.py
+          /usr/local/bin/python3 -m unittest discover -s tests -v
+      - name: Generate and email report using local Qwen
         env:
           GH_TOKEN: ${{ github.token }}
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           DIGEST_TO: ${{ secrets.DIGEST_TO }}
           DIGEST_FROM: ${{ vars.DIGEST_FROM }}
-          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
-          OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
-        run: python digest.py
+          LOCAL_MODEL_BASE_URL: ${{ vars.LOCAL_MODEL_BASE_URL }}
+          LOCAL_MODEL_NAME: ${{ vars.LOCAL_MODEL_NAME }}
+          LOCAL_MODEL_BATCH_CHARS: ${{ vars.LOCAL_MODEL_BATCH_CHARS }}
+          # Use the runner's local Strata config if no separate secret is supplied.
+          LOCAL_MODEL_API_KEY: ${{ secrets.LOCAL_MODEL_API_KEY }}
+        run: /usr/local/bin/python3 scripts/run_local.py
