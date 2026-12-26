@@ -16,7 +16,7 @@
 ## 一次性安装 Mac runner
 
 1. 打开仓库 **Settings → Actions → Runners → New self-hosted runner**，选择 **macOS / ARM64**。
-2. 在本机固定目录执行 GitHub 页面提供的下载和校验命令，例如 `~/Documents/Codex/ai-builders-runner`。不要将 runner 安装在工作流 checkout 的目录内。
+2. 在本机固定目录执行 GitHub 页面提供的下载和校验命令，例如 `~/Library/AI-Builders-Digest/runner`。不要将 runner 安装在工作流 checkout 的目录内。macOS 登录服务应使用不受 Documents 隐私限制、且路径不含空格的目录。
 3. 执行页面提供的 `./config.sh --url ... --token ...`，交互时为 runner 添加自定义标签 **`ai-builders-digest`**。默认的 `self-hosted`、`macOS`、`ARM64` 标签也应保留。注册令牌只在本机使用，不提交到代码。
 4. 先用 `./run.sh` 验证连接，页面应显示 runner 在线。若要登录后自动启动，停止前台 runner 后，在同一目录运行：
 
