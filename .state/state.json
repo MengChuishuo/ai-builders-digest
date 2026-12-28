@@ -1670,7 +1670,39 @@
     "https://x.com/adityaag/status/2136624967940997292",
     "https://www.youtube.com/watch?v=mWmSEsssR9Y"
   ],
-  "pending": null,
+  "pending": {
+    "date": "2026-12-28",
+    "created": 1798423831.1539462,
+    "body": "AI Builders Digest \u2014 2026-12-28\n\nLatest central-feed updates (not independently verified):\nx: feed timestamp 2026-12-27T06:26:43.922Z\npodcasts: feed timestamp 2026-12-27T06:26:48.430Z\nblogs: feed timestamp 2026-12-27T06:26:48.723Z\n\nX / TWITTER\n\nSwyx\nSwyx reports that Elon Musk confirmed a top post's link was not deboosted for over a year, validating Swyx's own late-2024 callout. He argues that most social media growth advice is cargo culting and encourages creators to focus on posting quality rather than obsessing over algorithmic posting habits.\nhttps://x.com/swyx/status/2136772170483482774\n\nThibault Sottiaux\nThibault Sottiaux of OpenAI notes that holiday-season traffic is putting their GPU fleet under significant load, surprising them with the volume of user activity.\nhttps://x.com/thsottiaux/status/2137032230476333092\n\nPeter Yang\nPeter Yang highlights Claude's Design canvas feature (triggered via /design), which he uses for iterating on UI/UX before having Claude build the actual app. He notes it is surprising that neither Codex nor Antigravity offer comparable built-in design functionality.\nhttps://x.com/petergyang/status/2137030602838958093\n\nNan Yu\nNan Yu (OpenAI Codex) argues that sensible AI regulation would mandate transparency when users interact with AI agents, noting this has wide-ranging implications for reply bots and paid content subscriptions.\nhttps://x.com/thenanyu/status/2136891860962693282\n\nThariq\nThariq (OpenAI, formerly Claude Code at Anthropic) observes that models have gained non-linear capability jumps\u2014now easily handling multiple tasks simultaneously where 6-8 months ago they could only focus on one task at a time with tool calls.\nhttps://x.com/trq212/status/2136965333894443166\n\nThariq\nThariq (OpenAI) shares a practical prompting technique to reduce AI slop: instruct the model to maintain a running list of taste and design decisions it encounters that weren't specified in the prompt, then output them along with alternatives considered.\nhttps://x.com/trq212/status/2136923689232855137\n\nGuillermo Rauch\nGuillermo Rauch (Vercel CEO) argues that while most people will produce impressive AI-generated software quickly, the real alpha is in shipping it to production and maintaining it\u2014highlighting that even trivial CLI programs carry a massive security and correctness surface. He frames each dependency or release as a 'mini-pandora box' spanning supply-chain security, release lifecycle management, post-quantum cryptography readiness, and proving invariants.\nhttps://x.com/rauchg/status/2136922186317496670\n\nAaron Levie\nAaron Levie (CEO of Box) argues that teams with similar budgets and talent levels are now seeing 10-20x differences in output purely based on their tech stack and process choices for agentic work. He identifies model selection, code review practices, ability to parallelize agent work, and context management as key drivers creating \"night and day\" execution gaps. Levie predicts these differences will become stark by 2027, noting that you can increasingly infer a company's tech stack from its velocity alone.\nhttps://x.com/levie/status/2136848546066206939\n\nZara Zhang\nZara Zhang announces that Pomelo is now offering $30 in free credits upon signup, along with free domain and hosting, and the ability to connect sites to custom domains at no cost.\nhttps://x.com/zarazhangrui/status/2136887900273086535\n\nNikunj Kothari\nNikunj Kothari (partner at FPV Ventures) humorously observes that selling to frontier AI labs feels as lucrative as being a real estate agent on Bay Area homes over $5M, highlighting the enormous deal sizes in the current AI infrastructure market.\nhttps://x.com/nikunj/status/2136824306747511280\n\nCOVERAGE\nFeed returned 23 X posts from 11 accounts, 0 blog articles and 1 podcast episodes.\n23 previously unprocessed items had usable text and links; 10 included.\nPodcast Do AI Models Know When They\u2019re Cheating? \u2014 Daniel Balsam, Goodfire CTO: omitted because the feed lacks a direct episode link.\nOmitted Swyx: Empty promotional remark with no substantive context beyond confirming a link. https://x.com/swyx/status/2136771265012904264\nOmitted Boris Cherny: Engagement bait pointing to an external prompt without substantive content or analysis. https://x.com/bcherny/status/2136982002243101156\nOmitted Thibault Sottiaux: Operational status update about a rate-limit reset; no substantive product or technical insight. https://x.com/thsottiaux/status/2136995950824673692\nOmitted Thibault Sottiaux: Contextless operational reply with no standalone meaning. https://x.com/thsottiaux/status/2136950577896870018\nOmitted Peter Yang: Personal opinion about a TV show unrelated to AI building or the industry. https://x.com/petergyang/status/2137042084158906650\nOmitted Peter Yang: Bare prediction without supporting context or analysis; reads as engagement bait. https://x.com/petergyang/status/2136993938712174894\nOmitted Thariq: Context-free follow-up tweet ('an example output') with no substantive content to summarize. https://x.com/trq212/status/2136923893533376975\nOmitted Amjad Masad: Unrelated political/joke content with no connection to AI building. https://x.com/amasad/status/2136965250339737744\nOmitted Guillermo Rauch: Short humorous quote with no AI-building substance or analysis. https://x.com/rauchg/status/2136913902185402858\nOmitted Zara Zhang: Personal announcement about starting a new Japanese-language account; no substantive product or technical content. https://x.com/zarazhangrui/status/2136992046368121249\nOmitted Zara Zhang: Empty promotional remark with only a link and 'Try now' \u2014 no context or substance provided. https://x.com/zarazhangrui/status/2136889101190369507\nOmitted Nikunj Kothari: Engagement bait \u2014 a joke listing vanity metrics without substantive analysis or product insight. https://x.com/nikunj/status/2137027994065731837\nOmitted Nikunj Kothari: Empty promotional remark with only an emoji and a link; no context or substance provided. https://x.com/nikunj/status/2136854849962779069\n\nGenerated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders",
+    "ids": [
+      "https://x.com/swyx/status/2136772170483482774",
+      "https://x.com/swyx/status/2136771265012904264",
+      "https://x.com/bcherny/status/2136982002243101156",
+      "https://x.com/thsottiaux/status/2137032230476333092",
+      "https://x.com/thsottiaux/status/2136995950824673692",
+      "https://x.com/thsottiaux/status/2136950577896870018",
+      "https://x.com/petergyang/status/2137042084158906650",
+      "https://x.com/petergyang/status/2137030602838958093",
+      "https://x.com/petergyang/status/2136993938712174894",
+      "https://x.com/thenanyu/status/2136891860962693282",
+      "https://x.com/trq212/status/2136965333894443166",
+      "https://x.com/trq212/status/2136923893533376975",
+      "https://x.com/trq212/status/2136923689232855137",
+      "https://x.com/amasad/status/2136965250339737744",
+      "https://x.com/rauchg/status/2136922186317496670",
+      "https://x.com/rauchg/status/2136913902185402858",
+      "https://x.com/levie/status/2136848546066206939",
+      "https://x.com/zarazhangrui/status/2136992046368121249",
+      "https://x.com/zarazhangrui/status/2136889101190369507",
+      "https://x.com/zarazhangrui/status/2136887900273086535",
+      "https://x.com/nikunj/status/2137027994065731837",
+      "https://x.com/nikunj/status/2136854849962779069",
+      "https://x.com/nikunj/status/2136824306747511280"
+    ],
+    "to": "chuishuomeng@gmail.com",
+    "from": "AI Builders Digest <digest@resend.dev>",
+    "key": "builders-5c7536cb88740496c7ac0d37796974e5b27cb7f03bfb89bc448f92f17c73be89"
+  },
   "last_date": "2026-12-27",
   "last_email_id": "01a2b527-bdfb-789c-89a4-e95a08a6247b"
 }
