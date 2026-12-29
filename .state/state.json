@@ -1691,33 +1691,24 @@
     "https://x.com/zarazhangrui/status/2136887900273086535",
     "https://x.com/nikunj/status/2137027994065731837",
     "https://x.com/nikunj/status/2136854849962779069",
-    "https://x.com/nikunj/status/2136824306747511280"
+    "https://x.com/nikunj/status/2136824306747511280",
+    "https://x.com/swyx/status/2137315027711643712",
+    "https://x.com/swyx/status/2137314285634339068",
+    "https://x.com/swyx/status/2137264037499129965",
+    "https://x.com/thsottiaux/status/2137338978378641753",
+    "https://x.com/petergyang/status/2137414598060114172",
+    "https://x.com/petergyang/status/2137393998381953215",
+    "https://x.com/petergyang/status/2137339572547883505",
+    "https://x.com/amasad/status/2137255081410220336",
+    "https://x.com/rauchg/status/2137429404385182045",
+    "https://x.com/rauchg/status/2137359316642562251",
+    "https://x.com/levie/status/2137398295471509893",
+    "https://x.com/zarazhangrui/status/2137427358621786331",
+    "https://x.com/zarazhangrui/status/2137347308090184089",
+    "https://x.com/zarazhangrui/status/2137260966073315378",
+    "https://x.com/danshipper/status/2137112234497323150"
   ],
-  "pending": {
-    "date": "2026-12-29",
-    "created": 1798508535.552759,
-    "body": "AI Builders Digest \u2014 2026-12-29\n\nLatest central-feed updates (not independently verified):\nx: feed timestamp 2026-12-28T06:37:14.102Z\npodcasts: feed timestamp 2026-12-28T06:37:18.083Z\nblogs: feed timestamp 2026-12-28T06:37:18.494Z\n\nX / TWITTER\n\nSwyx\nSwyx highlights that Hacker News has run on the same single-box architecture for over a decade, now handling 70 million visits per day from both humans and agents. The server uses an Intel Xeon E5-2637 v4 CPU with FreeBSD/SMP across 8 hardware threads, mirrored SSDs for data, and mirrored magnetic drives for logs on UFS.\nhttps://x.com/swyx/status/2137315027711643712\n\nThibault Sottiaux\nThibault Sottiaux of OpenAI hints at a product launch, saying something was pressed at 4pm PST and that it takes 10-15 minutes for the world to notice. The teaser suggests a significant Codex or ChatGPT announcement.\nhttps://x.com/thsottiaux/status/2137338978378641753\n\nPeter Yang\nPeter Yang offers an original opinion on Claude Projects, noting it works well for coding apps and games because it allows working on multiple features simultaneously. He is less convinced by its use for knowledge work, where he prefers to go deep on individual threads.\nhttps://x.com/petergyang/status/2137393998381953215\n\nAaron Levie\nAaron Levie (CEO of Box) identifies an \"agent bitter lesson\": the half-life of agent scaffolding is extremely short because new model capabilities routinely make previously necessary crutches obsolete. He argues that architectures should be highly flexible with no sentimentality toward prior design choices, dropping components the moment a model update makes them unnecessary\u2014often every 3-6 months. He notes the paradigm has flipped from constraining agents two years ago to dramatically expanding what they can safely do today.\nhttps://x.com/levie/status/2137398295471509893\n\nCOVERAGE\nFeed returned 15 X posts from 8 accounts, 0 blog articles and 1 podcast episodes.\n15 previously unprocessed items had usable text and links; 4 included.\nPodcast Ep 100: The State of Compute With Sail CEO Neil Movva: omitted because the feed lacks a direct episode link.\nOmitted Swyx: Empty promotional remark with no substantive content; linked context is absent. https://x.com/swyx/status/2137314285634339068\nOmitted Swyx: Personal chatter about buying a hotel; not relevant to AI building or technical insights. https://x.com/swyx/status/2137264037499129965\nOmitted Peter Yang: Personal travel content about building in Kyoto; no substantive AI or technical insight provided. https://x.com/petergyang/status/2137414598060114172\nOmitted Peter Yang: Engagement bait targeting gamers on Reddit; no substantive product announcement or technical insight. https://x.com/petergyang/status/2137339572547883505\nOmitted Amjad Masad: Vague reaction with absent quoted context; no substantive AI or technical content provided. https://x.com/amasad/status/2137255081410220336\nOmitted Guillermo Rauch: Empty promotional teaser with no substantive product details. https://x.com/rauchg/status/2137429404385182045\nOmitted Guillermo Rauch: Joke/meme tweet, not a substantive AI builders insight. https://x.com/rauchg/status/2137359316642562251\nOmitted Zara Zhang: Tweet contains only a link with no substantive commentary or context. https://x.com/zarazhangrui/status/2137427358621786331\nOmitted Zara Zhang: Personal promotional content about a Japanese-language video; not an AI builders insight. https://x.com/zarazhangrui/status/2137347308090184089\nOmitted Zara Zhang: Personal portfolio update walkthrough; unrelated to AI building or industry analysis. https://x.com/zarazhangrui/status/2137260966073315378\nOmitted Dan Shipper: Personal joke/meme about Harry Potter actors; no substantive content. https://x.com/danshipper/status/2137112234497323150\n\nGenerated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders",
-    "ids": [
-      "https://x.com/swyx/status/2137315027711643712",
-      "https://x.com/swyx/status/2137314285634339068",
-      "https://x.com/swyx/status/2137264037499129965",
-      "https://x.com/thsottiaux/status/2137338978378641753",
-      "https://x.com/petergyang/status/2137414598060114172",
-      "https://x.com/petergyang/status/2137393998381953215",
-      "https://x.com/petergyang/status/2137339572547883505",
-      "https://x.com/amasad/status/2137255081410220336",
-      "https://x.com/rauchg/status/2137429404385182045",
-      "https://x.com/rauchg/status/2137359316642562251",
-      "https://x.com/levie/status/2137398295471509893",
-      "https://x.com/zarazhangrui/status/2137427358621786331",
-      "https://x.com/zarazhangrui/status/2137347308090184089",
-      "https://x.com/zarazhangrui/status/2137260966073315378",
-      "https://x.com/danshipper/status/2137112234497323150"
-    ],
-    "to": "chuishuomeng@gmail.com",
-    "from": "AI Builders Digest <digest@resend.dev>",
-    "key": "builders-439e6cedb27f593b730bfd85d4c77369241eac96841e777c580a06d374e42376"
-  },
-  "last_date": "2026-12-28",
-  "last_email_id": "01a2ba69-f64f-7e00-a588-826c9511d459"
+  "pending": null,
+  "last_date": "2026-12-29",
+  "last_email_id": "01a2bf76-71fd-78b7-a005-973638e04238"
 }
