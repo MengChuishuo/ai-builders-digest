@@ -1786,7 +1786,15 @@
     "https://x.com/nikunj/status/2138624397745553880",
     "https://x.com/danshipper/status/2138706645165203738"
   ],
-  "pending": null,
+  "pending": {
+    "date": "2027-01-02",
+    "created": 1798858336.265311,
+    "body": "AI Builders Digest \u2014 2027-01-02\n\nLatest central-feed updates (not independently verified):\nx: feed timestamp 2027-01-01T06:29:02.608Z\npodcasts: feed timestamp 2027-01-01T06:29:08.097Z\nblogs: feed timestamp 2027-01-01T06:29:08.584Z\n\nNo new substantive updates were available in this run.\n\nCOVERAGE\nFeed returned 31 X posts from 14 accounts, 0 blog articles and 1 podcast episodes.\n0 previously unprocessed items had usable text and links; 0 included.\nPodcast Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review): omitted because the feed lacks a direct episode link.\n\nGenerated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders",
+    "ids": [],
+    "to": "chuishuomeng@gmail.com",
+    "from": "AI Builders Digest <digest@resend.dev>",
+    "key": "builders-bea8ffc444c51da748d4de059bdb62246a25a2d548ccab005c06be5587aa24a6"
+  },
   "last_date": "2027-01-01",
   "last_email_id": "01a2cff5-5cdc-71e4-870b-501365e508e9"
 }
